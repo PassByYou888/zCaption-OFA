@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "description": "zCaption-OFA model manifest: 2 runnable image-captioning model(s) - ofa-cn-base, ofa-cn-large. Files are downloaded from the dedicated ModelScope repositories PassByYou888/<repo>; weights are never committed to Git.",
+  "default_source": "modelscope",
+  "sources": {
+    "modelscope": {
+      "label": "Dedicated ModelScope repository (default)",
+      "url": "https://www.modelscope.cn/models/{repo}/resolve/{revision}/{path}"
+    }
+  },
+  "models_root": "models",
+  "models": [
+    {
+      "name": "ofa-cn-base",
+      "title": "OFA-CN caption base (Chinese, PyTorch)",
+      "license": "Apache-2.0",
+      "adapter": "ofa",
+      "enabled": true,
+      "used_by": [
+        "ofa"
+      ],
+      "runtime_required": true,
+      "dest": "models/ofa-cn-caption-base",
+      "upstream": "https://github.com/OFA-Sys/OFA",
+      "sources": {
+        "modelscope": {
+          "repo": "PassByYou888/ofa-cn-caption-base",
+          "revision": "master",
+          "prefix": ""
+        }
+      },
+      "tasks": [
+        "caption"
+      ],
+      "primary_weight": "caption_cn_base.pt",
+      "files": [
+        {
+          "path": "caption_cn_base.pt",
+          "size": 2172043600,
+          "sha256": "af58c5d0214314ece9db1ec64d1d5832a1b05f25ccaefb2a5eba0f71a1f73494",
+          "weight": true
+        },
+        {
+          "path": "BERT_CN_dict/dict.txt",
+          "size": 151790,
+          "sha256": "77254f85a4aac36919b2ebbaa27a4305ef4dd2a25bf1c428b595dea05e73df25",
+          "weight": false
+        },
+        {
+          "path": "BERT_CN_dict/vocab.txt",
+          "size": 109540,
+          "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+          "weight": false
+        },
+        {
+          "path": "LICENSE",
+          "size": 11361,
+          "sha256": "e08cc8299e2bb9cdff763de29d2e4e6bec5f558894acbefdaf7aad4126e47d66",
+          "weight": false
+        }
+      ],
+      "notes": "Chinese image captioning; about 160M params (ResNet101); enabled in 0.2.0; upstream OFA modeling code loaded from repos/OFA via built-in inference-only fairseq compat layer"
+    },
+    {
+      "name": "ofa-cn-large",
+      "title": "OFA-CN caption large (Chinese, PyTorch)",
+      "license": "Apache-2.0",
+      "adapter": "ofa",
+      "enabled": true,
+      "used_by": [
+        "ofa"
+      ],
+      "runtime_required": true,
+      "dest": "models/ofa-cn-caption-large",
+      "upstream": "https://github.com/OFA-Sys/OFA",
+      "sources": {
+        "modelscope": {
+          "repo": "PassByYou888/ofa-cn-caption-large",
+          "revision": "master",
+          "prefix": ""
+        }
+      },
+      "tasks": [
+        "caption"
+      ],
+      "primary_weight": "caption_cn_large.pt",
+      "files": [
+        {
+          "path": "caption_cn_large.pt",
+          "size": 5633959868,
+          "sha256": "36d5709bfb264e037d0fa8c6e3019ad78fe1b284140a548c84bfb7c26518cdab",
+          "weight": true
+        },
+        {
+          "path": "BERT_CN_dict/dict.txt",
+          "size": 151790,
+          "sha256": "77254f85a4aac36919b2ebbaa27a4305ef4dd2a25bf1c428b595dea05e73df25",
+          "weight": false
+        },
+        {
+          "path": "BERT_CN_dict/vocab.txt",
+          "size": 109540,
+          "sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+          "weight": false
+        },
+        {
+          "path": "LICENSE",
+          "size": 11361,
+          "sha256": "e08cc8299e2bb9cdff763de29d2e4e6bec5f558894acbefdaf7aad4126e47d66",
+          "weight": false
+        }
+      ],
+      "notes": "Chinese image captioning; about 443M params (ResNet152); enabled in 0.2.0; upstream OFA modeling code loaded from repos/OFA via built-in inference-only fairseq compat layer"
+    }
+  ]
+}
