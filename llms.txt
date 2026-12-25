@@ -1,0 +1,14 @@
+# zCaption-OFA
+
+> Local image-to-sentence captioning for Pascal: photo in, one Chinese sentence out — no OCR, no chat LLM, no cloud call. Single-backend OFA-CN.
+
+- Split from: zCaption-LF (multi-engine) at 2026-12-26; single-backend repository, one upstream engine.
+- Backend: OFA (ofa-cn-base, ofa-cn-large).
+- Protocol: LingoFuse App `Caption`, endpoint `ipc:caption`, `caption.info / caption.health / caption.list_models / caption.caption / caption.ping / caption.bye / caption.shutdown`.
+- Models: ofa-cn-base -> ModelScope PassByYou888/ofa-cn-caption-base (Apache-2.0); ofa-cn-large -> ModelScope PassByYou888/ofa-cn-caption-large (Apache-2.0)
+- Worker environment: `envs/ofa` (Python 3.11, PyTorch CPU), requirements `worker-ofa-py311.txt`.
+- Pascal: 6 client units in `clients/pascal/`, 9 Lazarus/FPC demos in `demos/pascal/` (1 CLI + 8 LCL windows with .lfm design files).
+- Verified run: 9/9 demo programs passed on Windows x64 CPU; evidence in `source-data/demo/`. GPU not verified.
+- Key docs: `README.md` (Chinese), `README_en.md`, `docs/API.md`, `docs/MODELS.md`, `docs/BUILD_AND_RUN.md`, `docs/DEMOS.md`, `docs/UI_DESIGN.md`, `demos/LEDGER.md`.
+- License: Apache-2.0 (code); weights fetched from ModelScope mirrors under upstream licences.
+- Author: Lao Zhang (QQ 600585), https://github.com/PassByYou888
