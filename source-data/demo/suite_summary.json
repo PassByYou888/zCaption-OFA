@@ -1,0 +1,78 @@
+{
+  "repo": "zCaption-OFA",
+  "generated_at": "2026-12-26 03:50:30",
+  "demos": [
+    {
+      "demo": "_1820_OFA_CLI",
+      "kind": "cli",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 32
+    },
+    {
+      "demo": "_1821_OFA_Studio",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 27
+    },
+    {
+      "demo": "_1822_OFA_AlbumLab",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 22
+    },
+    {
+      "demo": "_1823_OFA_Batch",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 22
+    },
+    {
+      "demo": "_1824_OFA_Compare",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 76
+    },
+    {
+      "demo": "_1825_OFA_Gallery",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=1/1",
+      "sec": 16
+    },
+    {
+      "demo": "_1826_OFA_Diag",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=9/9",
+      "sec": 15
+    },
+    {
+      "demo": "_1827_OFA_WordBoard",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 21
+    },
+    {
+      "demo": "_1828_OFA_FastSnap",
+      "kind": "gui",
+      "exit": 0,
+      "pass": true,
+      "detail": "passed=2/2",
+      "sec": 22
+    }
+  ]
+}

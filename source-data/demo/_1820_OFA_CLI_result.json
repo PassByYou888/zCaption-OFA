@@ -1,0 +1,26 @@
+{
+  "ok" : true,
+  "image" : "<repo>",
+  "model" : "",
+  "task" : "caption",
+  "error_code" : "",
+  "caption" : "带着狗狗去旅行",
+  "data" : {
+    "model" : "ofa-cn-base",
+    "task" : "caption",
+    "device" : "cpu",
+    "elapsed_ms" : 5.4851000000000004E+003,
+    "wall_ms" : 2.6640599999999999E+004,
+    "image_width" : 1280,
+    "image_height" : 853,
+    "max_new_tokens" : 40
+  },
+  "service" : {
+    "ok" : true,
+    "version" : "1.0.0",
+    "endpoint" : "ipc:caption",
+    "default_model" : "ofa-cn-base",
+    "summary" : "zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=0  captions=0  fail=0"
+  },
+  "total_ms" : 3.0734000000000000E+004
+}

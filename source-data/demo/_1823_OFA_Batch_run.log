@@ -1,0 +1,6 @@
+03:23:17  folder=<repo> images=2
+03:23:17  locating zCaption-OFA service...
+03:23:20  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=1  captions=4  fail=0  [ofa-cn-base:ready]
+03:23:21  批量描述中: 2 张 ...
+03:23:33  批量完成: 2/2
+03:23:36  screenshot=true <repo> True 1246x869

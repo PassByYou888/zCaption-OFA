@@ -1,0 +1,444 @@
+{
+  "repo": "zCaption-OFA",
+  "generated_at": "2026-12-26 03:50:30",
+  "demos": [
+    {
+      "demo": "_1820_OFA_CLI",
+      "kind": "cli",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 32,
+      "checks": [],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5485.1,
+          "wall_ms": 26640.6,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [],
+      "exe_bytes": 794624,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1820_OFA_CLI_result.json",
+      "run_log": "source-data/demo/_1820_OFA_CLI_run.log"
+    },
+    {
+      "demo": "_1821_OFA_Studio",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 27,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "model_list",
+          "ok": true,
+          "detail": "models=2"
+        },
+        {
+          "name": "caption",
+          "ok": true,
+          "detail": "ofa-cn-base / caption"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 6143.1,
+          "wall_ms": 16233.0,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1821_ofa_studio.png",
+          "exists": true,
+          "bytes": 310359
+        }
+      ],
+      "exe_bytes": 13763584,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1821_OFA_Studio_result.json",
+      "run_log": "source-data/demo/_1821_OFA_Studio_run.log"
+    },
+    {
+      "demo": "_1822_OFA_AlbumLab",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 22,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "album_saved",
+          "ok": true,
+          "detail": "<repo>"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5455.6,
+          "wall_ms": 5496.6,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "可爱的狗狗，让你爱不释手",
+          "ok": true,
+          "elapsed_ms": 6060.0,
+          "wall_ms": 6088.9,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1822_ofa_albumlab.png",
+          "exists": true,
+          "bytes": 90414
+        }
+      ],
+      "exe_bytes": 13733376,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1822_OFA_AlbumLab_result.json",
+      "artifacts": [
+        "source-data/demo/_1822_OFA_AlbumLab_album.md"
+      ],
+      "run_log": "source-data/demo/_1822_OFA_AlbumLab_run.log"
+    },
+    {
+      "demo": "_1823_OFA_Batch",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 22,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "image_count",
+          "ok": true,
+          "detail": "images=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5258.7,
+          "wall_ms": 5300.4,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "可爱的狗狗，让你爱不释手",
+          "ok": true,
+          "elapsed_ms": 5956.2,
+          "wall_ms": 6014.1,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1823_ofa_batch.png",
+          "exists": true,
+          "bytes": 82670
+        }
+      ],
+      "exe_bytes": 14158848,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1823_OFA_Batch_result.json",
+      "run_log": "source-data/demo/_1823_OFA_Batch_run.log"
+    },
+    {
+      "demo": "_1824_OFA_Compare",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "all",
+      "task": "compare",
+      "sec": 76,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "combos",
+          "ok": true,
+          "detail": "combos=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5703.5,
+          "wall_ms": 15960.8,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "ofa-cn-large",
+          "task": "caption",
+          "caption": "美丽的女人和她的狗",
+          "ok": true,
+          "elapsed_ms": 16518.6,
+          "wall_ms": 37522.0,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1824_ofa_compare.png",
+          "exists": true,
+          "bytes": 77185
+        }
+      ],
+      "exe_bytes": 14148096,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1824_OFA_Compare_result.json",
+      "run_log": "source-data/demo/_1824_OFA_Compare_run.log"
+    },
+    {
+      "demo": "_1825_OFA_Gallery",
+      "kind": "gui",
+      "passed": 1,
+      "total": 1,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 16,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "gallery_count",
+          "ok": true,
+          "detail": "images=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5295.3,
+          "wall_ms": 5336.5,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1825_ofa_gallery.png",
+          "exists": true,
+          "bytes": 460978
+        }
+      ],
+      "exe_bytes": 13752320,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1825_OFA_Gallery_result.json",
+      "run_log": "source-data/demo/_1825_OFA_Gallery_run.log"
+    },
+    {
+      "demo": "_1826_OFA_Diag",
+      "kind": "gui",
+      "passed": 9,
+      "total": 9,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 15,
+      "checks": [],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5092.6,
+          "wall_ms": 5151.9,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1826_ofa_diag.png",
+          "exists": true,
+          "bytes": 90749
+        }
+      ],
+      "exe_bytes": 13683200,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1826_OFA_Diag_result.json",
+      "run_log": "source-data/demo/_1826_OFA_Diag_run.log"
+    },
+    {
+      "demo": "_1827_OFA_WordBoard",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 21,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "word_rows",
+          "ok": true,
+          "detail": "rows=16"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5119.4,
+          "wall_ms": 5158.5,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "可爱的狗狗，让你爱不释手",
+          "ok": true,
+          "elapsed_ms": 5906.1,
+          "wall_ms": 5941.5,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1827_ofa_wordboard.png",
+          "exists": true,
+          "bytes": 102579
+        }
+      ],
+      "exe_bytes": 14149632,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1827_OFA_WordBoard_result.json",
+      "artifacts": [
+        "source-data/demo/_1827_OFA_WordBoard_wordboard.txt"
+      ],
+      "run_log": "source-data/demo/_1827_OFA_WordBoard_run.log"
+    },
+    {
+      "demo": "_1828_OFA_FastSnap",
+      "kind": "gui",
+      "passed": 2,
+      "total": 2,
+      "all_pass": true,
+      "model": "ofa-cn-base",
+      "task": "caption",
+      "sec": 22,
+      "checks": [
+        {
+          "name": "service_ready",
+          "ok": true,
+          "detail": "zCaption-OFA service already running at ipc:caption"
+        },
+        {
+          "name": "shots",
+          "ok": true,
+          "detail": "shots=2"
+        }
+      ],
+      "captions": [
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "带着狗狗去旅行",
+          "ok": true,
+          "elapsed_ms": 5190.7,
+          "wall_ms": 5237.0,
+          "image": 1280,
+          "x": 853
+        },
+        {
+          "model": "ofa-cn-base",
+          "task": "caption",
+          "caption": "可爱的狗狗，让你爱不释手",
+          "ok": true,
+          "elapsed_ms": 6256.7,
+          "wall_ms": 6294.9,
+          "image": 1280,
+          "x": 853
+        }
+      ],
+      "shots": [
+        {
+          "file": "demos/screenshots/1828_ofa_fastsnap.png",
+          "exists": true,
+          "bytes": 474449
+        }
+      ],
+      "exe_bytes": 13745152,
+      "service_ok": true,
+      "result_json": "source-data/demo/_1828_OFA_FastSnap_result.json",
+      "run_log": "source-data/demo/_1828_OFA_FastSnap_run.log"
+    }
+  ]
+}

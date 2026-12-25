@@ -1,0 +1,24 @@
+[03:21:56] ofa suite
+[03:22:06] service started pid=12404 log=<repo>
+[03:22:38] CLI _1820_OFA_CLI exit=0 (32s)
+[03:22:54] GUI _1821_OFA_Studio exit= pass=True passed=1/1 (15s)
+[03:23:16] GUI _1822_OFA_AlbumLab exit= pass=True passed=2/2 (22s)
+[03:23:39] GUI _1823_OFA_Batch exit= pass=True passed=2/2 (22s)
+[03:24:55] GUI _1824_OFA_Compare exit= pass=True passed=2/2 (76s)
+[03:25:12] GUI _1825_OFA_Gallery exit= pass=True passed=1/1 (16s)
+[03:25:27] GUI _1826_OFA_Diag exit= pass=True passed=9/9 (15s)
+[03:25:49] GUI _1827_OFA_WordBoard exit= pass=True passed=2/2 (21s)
+[03:26:12] GUI _1828_OFA_FastSnap exit= pass=True passed=2/2 (22s)
+[03:26:12] SUMMARY zCaption-OFA: total=9 failed=8
+[03:35:28] ofa studio
+[03:35:39] service started pid=12708 log=<repo>
+[03:36:04] GUI _1821_OFA_Studio exit= pass=True passed=1/1 (24s)
+[03:36:04] SUMMARY zCaption-OFA: total=1 failed=1
+[03:36:04] ofa compare
+[03:36:14] service started pid=3688 log=<repo>
+[03:37:19] GUI _1824_OFA_Compare exit= pass=True passed=2/2 (64s)
+[03:37:19] SUMMARY zCaption-OFA: total=1 failed=1
+[03:43:17] studio zCaption-OFA
+[03:43:27] service started pid=6776 log=<repo>
+[03:43:54] GUI _1821_OFA_Studio exit= pass=True passed=1/1 (27s)
+[03:43:55] SUMMARY zCaption-OFA: total=1 failed=1

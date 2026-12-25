@@ -1,0 +1,11 @@
+zCaption-OFA CLI demo, endpoint=ipc:caption
+image: <repo> (240858 bytes)
+requested: model= task=caption
+service ready in 2125 ms: zCaption-OFA service already running at ipc:caption
+info: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=0  captions=0  fail=0
+  model: ofa-cn-base  [stopped]  OFA-CN caption base (Chinese, PyTorch)  device=cpu
+  model: ofa-cn-large  [stopped]  OFA-CN caption large (Chinese, PyTorch)  device=cpu
+caption[ofa-cn-base / caption]: 带着狗狗去旅行
+inference 5.49 s, wall 26.64 s, image 1280x853, device cpu
+result json: <repo>
+run log: <repo>  (True)

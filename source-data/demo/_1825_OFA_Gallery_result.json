@@ -1,0 +1,15 @@
+{
+  "demo": "gallery",
+  "model": "ofa-cn-base",
+  "task": "caption",
+  "image": "<repo>",
+  "service_ok": true,
+  "service": "zCaption-OFA service already running at ipc:caption",
+  "passed": 1,
+  "total": 1,
+  "all_pass": true,
+  "results": [{"ok":true,"caption":"带着狗狗去旅行","model":"ofa-cn-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":40,"elapsed_ms":5295.3,"wall_ms":5336.5,"error_code":"","error_message":""}],
+  "extra": {"checks":[{"name":"service_ready","ok":true,"detail":"zCaption-OFA service already running at ipc:caption"},{"name":"gallery_count","ok":true,"detail":"images=2"}]},
+  "screenshot": "<repo>",
+  "log_file": "<repo>"
+}
