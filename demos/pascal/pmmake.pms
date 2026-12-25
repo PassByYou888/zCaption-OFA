@@ -1,0 +1,31 @@
+# ===========================================================================
+# zCaption-OFA Pascal demo build script (Pascal Make / pmmake)
+#
+#   pmmake demos\pascal\pmmake.pms --dry-run
+#   pmmake demos\pascal\pmmake.pms --build --mode=Release
+#
+# Discovers every Pascal demo (.lpr) under this folder: the CLI stays console,
+# projects with a paired .lfm become LCL GUI applications.  All paths are
+# relative to this script's folder.
+# ===========================================================================
+
+defaults begin
+  kind        = console;
+  optimize    = 2;
+  debuginfo   = off;
+  modes       = Debug, Release;
+  defaultmode = Release;
+  emitpaths   = off;
+  scan        = off;
+end
+
+discover '.' begin
+  depth    = 2;
+  kinds    = lpi;
+  missing  = generate;
+  existing = correct;
+  kind     = auto;
+  unitpath = '..\..\clients\pascal', 'common', 'zcore';
+  output   = 'Binary';
+  intdir   = '..\..\..\Temp\dcu\${project}';
+end
