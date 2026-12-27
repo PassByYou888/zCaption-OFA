@@ -1,14 +1,14 @@
-03:25:12  locating zCaption-OFA service...
-03:25:15  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=2  captions=9  fail=0  [ofa-cn-base:ready, ofa-cn-large:ready]
-03:25:15  check service_ready = true (zCaption-OFA service already running at ipc:caption)
-03:25:15  check service_info = true (1.0.0 / zCaption-OFA)
-03:25:15  check protocol_v1 = true (protocol=1)
-03:25:15  check default_model = true (ofa-cn-base)
-03:25:15  check model_count = true (models=2 expected=2)
-03:25:15  check models_ready = true (2/2 ready)
-03:25:16  探测运行中: ofa-cn-base ...
-03:25:22  check caption_probe = true ()
-03:25:22  check caption_nonempty = true (带着狗狗去旅行)
-03:25:22  check caption_elapsed = true (5.09 s)
-03:25:22  体检完成: 9/9
-03:25:25  screenshot=true <repo> True 1186x829
+06:45:05  locating zCaption-OFA service...
+06:45:07  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=2  captions=10  fail=0  [ofa-cn-base:ready, ofa-cn-large:ready]
+06:45:07  check service_ready = true (zCaption-OFA service already running at ipc:caption)
+06:45:07  check service_info = true (1.0.0 / zCaption-OFA)
+06:45:07  check protocol_v1 = true (protocol=1)
+06:45:07  check default_model = true (ofa-cn-base)
+06:45:07  check model_count = true (models=2 expected=2)
+06:45:07  check models_ready = true (2/2 ready)
+06:45:09  探测运行中: ofa-cn-base ...
+06:45:12  check caption_probe = true ()
+06:45:12  check caption_nonempty = true (带着狗狗去旅行)
+06:45:12  check caption_elapsed = true (2.89 s)
+06:45:12  体检完成: 9/9
+06:45:15  screenshot=true <repo> True 1186x829

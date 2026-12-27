@@ -61,6 +61,8 @@ function CapAssetsDir: string;
 function CapDefaultImage: string;
 function CapSecondImage: string;
 function ListImages(const ADir: string): TStringList;
+function CapByteNameCmp(List: TStringList; Index1, Index2: Integer): Integer;
+function CapDisplayPath(const APath: string): string;
 procedure AddJob(var AJobs: TCapJobArray; const AModel, ATask, AImage: string;
   AMaxNewTokens: Integer = 0);
 procedure CapFillModelCombo(Cmb: TComboBox; Ids: TStringList; const ML: TCAPTIONModelList;
@@ -350,13 +352,28 @@ begin
   end;
 end;
 
+function CapDisplayPath(const APath: string): string;
+var
+  cwd: string;
+begin
+  Result := APath;
+  cwd := IncludeTrailingPathDelimiter(GetCurrentDir);
+  if (Length(APath) > Length(cwd)) and (Pos(LowerCase(cwd), LowerCase(APath)) = 1) then
+    Result := Copy(APath, Length(cwd) + 1, MaxInt);
+end;
+
+function CapByteNameCmp(List: TStringList; Index1, Index2: Integer): Integer;
+begin
+  Result := CompareStr(List[Index1], List[Index2]);
+end;
+
 function ListImages(const ADir: string): TStringList;
 var
   sr: TSearchRec;
   ext: string;
 begin
   Result := TStringList.Create;
-  Result.Sorted := True;
+  Result.Sorted := False;
   if not DirectoryExists(ADir) then Exit;
   if FindFirst(IncludeTrailingPathDelimiter(ADir) + '*.*', faAnyFile, sr) = 0 then
     begin
@@ -370,6 +387,7 @@ begin
       until FindNext(sr) <> 0;
       SysUtils.FindClose(sr);
     end;
+  Result.CustomSort(@CapByteNameCmp);
 end;
 
 procedure AddJob(var AJobs: TCapJobArray; const AModel, ATask, AImage: string;

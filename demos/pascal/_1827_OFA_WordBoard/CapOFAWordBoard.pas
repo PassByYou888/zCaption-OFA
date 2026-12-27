@@ -315,7 +315,7 @@ begin
       if FResults[i].Ok then
         TokenizeCaption(string(FResults[i].Caption.Text), bag);
     total := bag.Count;
-    bag.Sort;
+    bag.CustomSort(@CapByteNameCmp);
     SetLength(toks, 0);
     SetLength(counts, 0);
     i := 0;

@@ -119,6 +119,7 @@ Design file: `CapOFAFastSnap.lfm` / `CapOFAFastSnap.pas` (class `TOFAFastSnap`),
 ## Screenshots
 
 Every window screenshot is a real client-area capture produced by the demo itself after real inference (`demos/screenshots/<demo number>_<repo>_<role>.png`). The CLI has no window and therefore no screenshot; its run log is archived as `source-data/demo/<cli>_run.log`.
+Additional state captures use the same naming: `<name>_ready.png` is the window settled before the run (all eight GUI demos) and `<name>_small_dog.png` is a second run on `demos\assets\small_dog.jpg` (image demos only).
 
 ## Running the suite
 

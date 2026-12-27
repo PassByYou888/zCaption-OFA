@@ -268,9 +268,9 @@ begin
     end;
   MemoAlbum.Text := txt;
   if WriteFileTextUtf8(FAlbumPath, txt) then
-    AddLog('album saved: ' + FAlbumPath)
+    AddLog('album saved: ' + CapDisplayPath(FAlbumPath))
   else
-    AddLog('album save failed: ' + FAlbumPath);
+    AddLog('album save failed: ' + CapDisplayPath(FAlbumPath));
 end;
 
 procedure TOFAAlbumLab.StartRun;

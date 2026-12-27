@@ -8,8 +8,8 @@
   "passed": 9,
   "total": 9,
   "all_pass": true,
-  "results": [{"ok":true,"caption":"带着狗狗去旅行","model":"ofa-cn-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":40,"elapsed_ms":5092.6,"wall_ms":5151.9,"error_code":"","error_message":""}],
-  "extra": {"checks_summary":{"passed":9,"total":9},"service":{"ok":true,"service":"zCaption-OFA","version":"1.0.0","default_model":"ofa-cn-base","models_total":2,"ready_count":2,"caption_count":9,"caption_fail":0}},
+  "results": [{"ok":true,"caption":"带着狗狗去旅行","model":"ofa-cn-base","task":"caption","device":"cpu","image_width":1280,"image_height":853,"max_new_tokens":40,"elapsed_ms":2893.5,"wall_ms":2943.9,"error_code":"","error_message":""}],
+  "extra": {"checks_summary":{"passed":9,"total":9},"service":{"ok":true,"service":"zCaption-OFA","version":"1.0.0","default_model":"ofa-cn-base","models_total":2,"ready_count":2,"caption_count":10,"caption_fail":0}},
   "screenshot": "<repo>",
   "log_file": "<repo>"
 }

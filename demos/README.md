@@ -46,3 +46,5 @@ Both are real photographs; no AI-generated image is presented as a real scene.
 - `screenshots/1826_ofa_diag.png` - Service health check (_1826_OFA_Diag)
 - `screenshots/1827_ofa_wordboard.png` - Caption word board (_1827_OFA_WordBoard)
 - `screenshots/1828_ofa_fastsnap.png` - Fast snap streak (_1828_OFA_FastSnap)
+
+Additional state captures sit next to each main screenshot: `<stem>_ready.png` is the window settled right after launch (service ready, before the run), and for image demos `<stem>_small_dog.png` is the same demo run on `demos\assets\small_dog.jpg`.

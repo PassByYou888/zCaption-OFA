@@ -1,7 +1,7 @@
-03:22:54  folder=<repo> images=2
-03:22:55  locating zCaption-OFA service...
-03:22:57  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=1  captions=2  fail=0  [ofa-cn-base:ready]
-03:22:58  相册生成中: 2 张 ...
-03:23:11  album saved: <repo>
-03:23:11  相册完成: 2/2
-03:23:14  screenshot=true <repo> True 1246x869
+06:42:35  folder=demos\assets\ images=2
+06:42:36  locating zCaption-OFA service...
+06:42:38  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=1  captions=1  fail=0  [ofa-cn-base:ready]
+06:42:40  相册生成中: 2 张 ...
+06:42:47  album saved: demos\pascal\Binary\_1822_OFA_AlbumLab_album.md
+06:42:47  相册完成: 2/2
+06:42:50  screenshot=true <repo> True 1246x869

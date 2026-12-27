@@ -1,7 +1,7 @@
-03:25:28  folder=<repo> images=2
-03:25:28  locating zCaption-OFA service...
-03:25:31  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=2  captions=10  fail=0  [ofa-cn-base:ready, ofa-cn-large:ready]
-03:25:32  词板生成中: 2 张 ...
-03:25:44  wordboard: tokens=17, unique=16, rows=16
-03:25:44  词板完成: 2/2
-03:25:47  screenshot=true <repo> True 1246x869
+06:45:25  folder=demos\assets\ images=2
+06:45:25  locating zCaption-OFA service...
+06:45:28  service ready: zCaption-OFA 1.0.0  app=Caption  default=ofa-cn-base  models=2  ready=2  captions=11  fail=0  [ofa-cn-base:ready, ofa-cn-large:ready]
+06:45:29  词板生成中: 2 张 ...
+06:45:36  wordboard: tokens=17, unique=16, rows=16
+06:45:36  词板完成: 2/2
+06:45:39  screenshot=true <repo> True 1246x869
