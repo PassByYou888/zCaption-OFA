@@ -13,6 +13,7 @@ object TOFAWordBoard: TOFAWordBoard
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFAWordBoard: TOFAWordBoard
       Caption = 'OFA Lantern · 描述词板 / WordBoard'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFAWordBoard: TOFAWordBoard
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFAWordBoard: TOFAWordBoard
       Caption = '用途：批量描述后把每句描述拆成词条（英文按单词、中文按双字词）统计频次，生成可复用的“描述词板”。点击路径：1. 选择目录与模型；2. 点击 [生成词板]；3. 左侧看逐图描述，中间看 Top 词条与占比，右侧看日志；结果另存 _wordboard.txt。命令行 --auto 自动生成。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True

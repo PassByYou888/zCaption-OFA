@@ -13,6 +13,7 @@ object TOFAStudio: TOFAStudio
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFAStudio: TOFAStudio
       Caption = 'OFA Lantern · 单图描述工作台 / Studio'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFAStudio: TOFAStudio
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFAStudio: TOFAStudio
       Caption = '用途：本仓库主工作台，把一张图片直接变成一句话描述（纯图像描述模型即时输出，不经过大语言模型）。点击路径：1. [选择图片...] 或直接用默认示例图；2. 在 [模型] 下拉框选择本仓模型（本仓模型均为单任务 caption）；3. 点击 [开始描述]；4. 右侧查看描述结果、耗时与模型信息。命令行 --auto 会自动完成一次描述并写出 _result.json 与截屏。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -241,6 +245,7 @@ object TOFAStudio: TOFAStudio
         Caption = '正在准备服务...'
         Font.Color = 1843770
         Font.Height = -16
+        Font.Quality = fqCleartypeNatural
         Font.Name = 'Microsoft YaHei UI'
         ParentFont = False
         Layout = tlCenter

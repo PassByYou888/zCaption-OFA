@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFAAlbumLab;
+{$R *.res}
 
 var
   OFAAlbumLabForm: TOFAAlbumLab;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 相册说明 / AlbumLab';
   Application.CreateForm(TOFAAlbumLab, OFAAlbumLabForm);

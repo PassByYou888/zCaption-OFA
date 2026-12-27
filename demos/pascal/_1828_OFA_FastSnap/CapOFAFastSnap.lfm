@@ -13,6 +13,7 @@ object TOFAFastSnap: TOFAFastSnap
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFAFastSnap: TOFAFastSnap
       Caption = 'OFA Lantern · 快拍连击 / FastSnap'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFAFastSnap: TOFAFastSnap
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFAFastSnap: TOFAFastSnap
       Caption = '用途：把“图进句出”的即时感放大——大字号展示当前图片的一句话描述，可逐张 [下一张] 或一键 [连拍全部]。点击路径：1. 默认载入目录内图片；2. 点击 [下一张] 单张连击，或 [连拍全部] 一次跑完；3. 右侧大字区看当前描述，下方记录逐张明细。命令行 --auto 自动连拍。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -219,6 +223,7 @@ object TOFAFastSnap: TOFAFastSnap
           Caption = '等待第一拍...'
           Font.Color = 1843770
           Font.Height = -24
+          Font.Quality = fqCleartypeNatural
           Font.Name = 'Microsoft YaHei UI'
           Font.Style = [fsBold]
           ParentFont = False

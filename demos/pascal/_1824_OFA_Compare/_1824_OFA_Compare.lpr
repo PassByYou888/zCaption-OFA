@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFACompare;
+{$R *.res}
 
 var
   OFACompareForm: TOFACompare;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 同图多模型对比 / Compare';
   Application.CreateForm(TOFACompare, OFACompareForm);

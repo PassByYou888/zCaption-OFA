@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFAStudio;
+{$R *.res}
 
 var
   OFAStudioForm: TOFAStudio;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 单图描述工作台 / Studio';
   Application.CreateForm(TOFAStudio, OFAStudioForm);

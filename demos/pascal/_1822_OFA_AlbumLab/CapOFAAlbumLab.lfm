@@ -13,6 +13,7 @@ object TOFAAlbumLab: TOFAAlbumLab
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFAAlbumLab: TOFAAlbumLab
       Caption = 'OFA Lantern · 相册说明 / AlbumLab'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFAAlbumLab: TOFAAlbumLab
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFAAlbumLab: TOFAAlbumLab
       Caption = '用途：把一个图片目录批量描述后自动编写成一份 Markdown 相册说明（每图一节：图名、引用链接、描述、耗时）。点击路径：1. 选择目录与模型；2. 点击 [生成相册说明]；3. 左侧预览相册 markdown，右侧看日志；结果自动存为 _album.md。命令行 --auto 自动完成。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True

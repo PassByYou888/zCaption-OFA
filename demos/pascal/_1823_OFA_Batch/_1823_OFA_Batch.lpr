@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFABatch;
+{$R *.res}
 
 var
   OFABatchForm: TOFABatch;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 批量描述队列 / Batch';
   Application.CreateForm(TOFABatch, OFABatchForm);

@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFAGallery;
+{$R *.res}
 
 var
   OFAGalleryForm: TOFAGallery;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 图库浏览描述 / Gallery';
   Application.CreateForm(TOFAGallery, OFAGalleryForm);

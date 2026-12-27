@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFADiag;
+{$R *.res}
 
 var
   OFADiagForm: TOFADiag;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 服务体检 / Diag';
   Application.CreateForm(TOFADiag, OFADiagForm);

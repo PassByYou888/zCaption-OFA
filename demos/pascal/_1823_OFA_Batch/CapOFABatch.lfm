@@ -13,6 +13,7 @@ object TOFABatch: TOFABatch
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFABatch: TOFABatch
       Caption = 'OFA Lantern · 批量描述队列 / Batch'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFABatch: TOFABatch
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFABatch: TOFABatch
       Caption = '用途：对目录内所有图片批量生成一句话描述，汇总为表格便于导出核对。点击路径：1. [选择目录...] 选定图片目录（默认 demos\assets）；2. 选择模型；3. 点击 [批量描述]；4. 表格中查看每张图的描述、耗时与状态，右侧日志留痕。命令行 --auto 自动跑完整个目录。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True

@@ -13,6 +13,7 @@ object TOFACompare: TOFACompare
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFACompare: TOFACompare
       Caption = 'OFA Lantern · 同图多模型对比 / Compare'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFACompare: TOFACompare
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFACompare: TOFACompare
       Caption = '用途：同一张图片交给本仓全部模型（每个模型各跑一次 caption）并排对比描述差异。点击路径：1. 选择或保留默认对比图片；2. 点击 [运行全部对比]；3. 在表格中逐行查看模型、任务、耗时与描述。命令行 --auto 自动完成全部组合。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True

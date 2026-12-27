@@ -10,12 +10,13 @@ uses
   cthreads,
   {$ENDIF}
   SysUtils, Interfaces, Forms, CapOFAFastSnap;
+{$R *.res}
 
 var
   OFAFastSnapForm: TOFAFastSnap;
 begin
   RequireDerivedFormResource := True;
-  Application.Scaled := False;
+  Application.Scaled := True;
   Application.Initialize;
   Application.Title := 'OFA Lantern · 快拍连击 / FastSnap';
   Application.CreateForm(TOFAFastSnap, OFAFastSnapForm);

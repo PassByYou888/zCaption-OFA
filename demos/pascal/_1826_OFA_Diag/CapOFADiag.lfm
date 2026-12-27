@@ -13,6 +13,7 @@ object TOFADiag: TOFADiag
   Font.Charset = DEFAULT_CHARSET
   Font.Color = 1843770
   Font.Height = -16
+  Font.Quality = fqCleartypeNatural
   Font.Name = 'Microsoft YaHei UI'
   Font.Style = []
   Position = poScreenCenter
@@ -49,6 +50,7 @@ object TOFADiag: TOFADiag
       Caption = 'OFA Lantern · 服务体检 / Diag'
       Font.Color = 15136511
       Font.Height = -28
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       Font.Style = [fsBold]
       ParentFont = False
@@ -64,6 +66,7 @@ object TOFADiag: TOFADiag
       Caption = 'OFA-CN · LingoFuse ipc:caption'
       Font.Color = 9885434
       Font.Height = -15
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
@@ -77,6 +80,7 @@ object TOFADiag: TOFADiag
       Caption = '用途：一键体检本仓服务——服务信息、协议版本、默认模型、模型清单与就绪状态，并做一次真实描述探针。点击路径：1. 打开即自动体检；2. 点击 [重新体检] 可重跑；3. 左侧查看每一项 [PASS]/[FAIL] 与详情，右侧查看日志。命令行 --auto 输出完整体检结果。'
       Font.Color = 12903162
       Font.Height = -16
+      Font.Quality = fqCleartypeNatural
       Font.Name = 'Microsoft YaHei UI'
       ParentFont = False
       Transparent = True
